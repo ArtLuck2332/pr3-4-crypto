@@ -1,0 +1,22 @@
+{"python": "3.14.10", "platform": "Linux-7.2.15+kali-amd64-x86_64-with-glibc2.43", "cryptography": "48.0.1", "repeats": 5, "note": "AES includes HKDF, encoding and authentication, excludes disk and encrypted keystore; RSA in-memory. All decryptions and signatures verified."}
+Groups: 51 Measurements: 255
+AES 256, 1 MiB:
+AES-GCM 256 encrypt 2.704584 ms
+AES-GCM 256 decrypt 1.88814 ms
+AES-CBC 256 encrypt 6.198164 ms
+AES-CBC 256 decrypt 4.538729 ms
+RSA 2048 keygen 68.615466 ms
+RSA 2048 encrypt 0.110796 ms
+RSA 2048 decrypt 1.242197 ms
+RSA 2048 sign 0.926038 ms
+RSA 2048 verify 0.05059 ms
+RSA 3072 keygen 239.633662 ms
+RSA 3072 encrypt 0.208482 ms
+RSA 3072 decrypt 3.790504 ms
+RSA 3072 sign 2.764372 ms
+RSA 3072 verify 0.082452 ms
+RSA 4096 keygen 1285.915927 ms
+RSA 4096 encrypt 0.208013 ms
+RSA 4096 decrypt 7.531403 ms
+RSA 4096 sign 6.396367 ms
+RSA 4096 verify 0.135068 ms

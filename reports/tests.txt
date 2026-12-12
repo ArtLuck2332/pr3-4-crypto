@@ -1,0 +1,16 @@
+test_aes_all_sizes_modes (test_crypto.CryptoTests.test_aes_all_sizes_modes) ... ok
+test_aes_tamper (test_crypto.CryptoTests.test_aes_tamper) ... ok
+test_header_tamper (test_crypto.CryptoTests.test_header_tamper) ... ok
+test_hybrid (test_crypto.CryptoTests.test_hybrid) ... ok
+test_invalid_size (test_crypto.CryptoTests.test_invalid_size) ... ok
+test_pem (test_crypto.CryptoTests.test_pem) ... ok
+test_rotation (test_crypto.CryptoTests.test_rotation) ... ok
+test_rsa_oaep (test_crypto.CryptoTests.test_rsa_oaep) ... ok
+test_rsa_oversize (test_crypto.CryptoTests.test_rsa_oversize) ... ok
+test_signature (test_crypto.CryptoTests.test_signature) ... ok
+test_wrong_aes_key (test_crypto.CryptoTests.test_wrong_aes_key) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.554s
+
+OK

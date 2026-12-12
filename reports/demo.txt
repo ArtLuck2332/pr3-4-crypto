@@ -1,0 +1,13 @@
+{"utc": "2026-12-12T07:33:12.171394+00:00", "operation": "aes-GCM-roundtrip", "result": "ok", "algorithm": "AES-GCM", "bits": 256, "ms": 0.0831, "error_type": null}
+{"utc": "2026-12-12T07:33:12.171915+00:00", "operation": "aes-GCM-tamper", "result": "rejected", "algorithm": "AES-GCM", "bits": 256, "ms": 0.0741, "error_type": "InvalidTag"}
+{"utc": "2026-12-12T07:33:12.172408+00:00", "operation": "aes-CBC-roundtrip", "result": "ok", "algorithm": "AES-CBC", "bits": 256, "ms": 0.0783, "error_type": null}
+{"utc": "2026-12-12T07:33:12.172599+00:00", "operation": "aes-CBC-tamper", "result": "rejected", "algorithm": "AES-CBC", "bits": 256, "ms": 0.0519, "error_type": "ValueError"}
+{"utc": "2026-12-12T07:33:12.332873+00:00", "operation": "rotation-old-key-retained", "result": "ok", "algorithm": "AES", "bits": 192, "ms": 76.4894, "error_type": null}
+{"utc": "2026-12-12T07:33:12.401705+00:00", "operation": "wrong-password", "result": "rejected", "algorithm": "AES", "bits": 192, "ms": 68.5985, "error_type": "InvalidTag"}
+{"utc": "2026-12-12T07:33:12.652496+00:00", "operation": "rsa-oaep-roundtrip", "result": "ok", "algorithm": "RSA-OAEP", "bits": 3072, "ms": 3.9308, "error_type": null}
+{"utc": "2026-12-12T07:33:12.655850+00:00", "operation": "rsa-pss-verify", "result": "ok", "algorithm": "RSA-PSS", "bits": 3072, "ms": 0.1155, "error_type": null}
+{"utc": "2026-12-12T07:33:12.656103+00:00", "operation": "signature-tamper", "result": "rejected", "algorithm": "RSA-PSS", "bits": 3072, "ms": 0.1097, "error_type": "InvalidSignature"}
+{"utc": "2026-12-12T07:33:12.659697+00:00", "operation": "hybrid-64KiB", "result": "ok", "algorithm": "RSA-OAEP+AES-256-GCM", "bits": 3072, "ms": 3.0059, "error_type": null}
+{"utc": "2026-12-12T07:33:12.718976+00:00", "operation": "hybrid-wrong-recipient", "result": "rejected", "algorithm": "RSA-OAEP+AES-256-GCM", "bits": 3072, "ms": 59.1629, "error_type": "ValueError"}
+{"utc": "2026-12-12T07:33:12.719479+00:00", "operation": "invalid-pem", "result": "rejected", "algorithm": "RSA", "bits": null, "ms": 0.0827, "error_type": "ValueError"}
+Demo passed: 12 / 12

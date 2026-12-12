@@ -1,0 +1,74 @@
+[
+  {
+    "scenario": "aes-GCM-roundtrip",
+    "pass": true,
+    "expected_rejection": false,
+    "error_type": null
+  },
+  {
+    "scenario": "aes-GCM-tamper",
+    "pass": true,
+    "expected_rejection": true,
+    "error_type": "InvalidTag"
+  },
+  {
+    "scenario": "aes-CBC-roundtrip",
+    "pass": true,
+    "expected_rejection": false,
+    "error_type": null
+  },
+  {
+    "scenario": "aes-CBC-tamper",
+    "pass": true,
+    "expected_rejection": true,
+    "error_type": "ValueError"
+  },
+  {
+    "scenario": "rotation-old-key-retained",
+    "pass": true,
+    "expected_rejection": false,
+    "error_type": null
+  },
+  {
+    "scenario": "wrong-password",
+    "pass": true,
+    "expected_rejection": true,
+    "error_type": "InvalidTag"
+  },
+  {
+    "scenario": "rsa-oaep-roundtrip",
+    "pass": true,
+    "expected_rejection": false,
+    "error_type": null
+  },
+  {
+    "scenario": "rsa-pss-verify",
+    "pass": true,
+    "expected_rejection": false,
+    "error_type": null
+  },
+  {
+    "scenario": "signature-tamper",
+    "pass": true,
+    "expected_rejection": true,
+    "error_type": "InvalidSignature"
+  },
+  {
+    "scenario": "hybrid-64KiB",
+    "pass": true,
+    "expected_rejection": false,
+    "error_type": null
+  },
+  {
+    "scenario": "hybrid-wrong-recipient",
+    "pass": true,
+    "expected_rejection": true,
+    "error_type": "ValueError"
+  },
+  {
+    "scenario": "invalid-pem",
+    "pass": true,
+    "expected_rejection": true,
+    "error_type": "ValueError"
+  }
+]

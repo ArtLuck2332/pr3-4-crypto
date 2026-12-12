@@ -1,0 +1,776 @@
+{
+  "environment": {
+    "python": "3.14.10",
+    "platform": "Linux-7.2.15+kali-amd64-x86_64-with-glibc2.43",
+    "cryptography": "48.0.1",
+    "repeats": 5,
+    "note": "AES includes HKDF, encoding and authentication, excludes disk and encrypted keystore; RSA in-memory. All decryptions and signatures verified."
+  },
+  "rows": [
+    {
+      "algorithm": "AES-GCM",
+      "bits": 128,
+      "bytes": 1024,
+      "operation": "encrypt",
+      "median_ms": 0.021536,
+      "mib_per_s": 45.346,
+      "samples_ms": [
+        1.006705,
+        0.028448,
+        0.021136,
+        0.018832,
+        0.021536
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 128,
+      "bytes": 1024,
+      "operation": "decrypt",
+      "median_ms": 0.019333,
+      "mib_per_s": 50.513,
+      "samples_ms": [
+        0.051688,
+        0.022938,
+        0.019333,
+        0.018331,
+        0.018432
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 128,
+      "bytes": 1024,
+      "operation": "encrypt",
+      "median_ms": 0.040068,
+      "mib_per_s": 24.373,
+      "samples_ms": [
+        3.019714,
+        0.055094,
+        0.038865,
+        0.040068,
+        0.033857
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 128,
+      "bytes": 1024,
+      "operation": "decrypt",
+      "median_ms": 0.041871,
+      "mib_per_s": 23.323,
+      "samples_ms": [
+        0.087749,
+        0.041871,
+        0.034859,
+        0.033357,
+        0.047481
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 128,
+      "bytes": 65536,
+      "operation": "encrypt",
+      "median_ms": 0.160672,
+      "mib_per_s": 388.991,
+      "samples_ms": [
+        0.241008,
+        0.199739,
+        0.160672,
+        0.108985,
+        0.107182
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 128,
+      "bytes": 65536,
+      "operation": "decrypt",
+      "median_ms": 0.130622,
+      "mib_per_s": 478.48,
+      "samples_ms": [
+        0.134928,
+        0.135329,
+        0.130622,
+        0.128418,
+        0.129219
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 128,
+      "bytes": 65536,
+      "operation": "encrypt",
+      "median_ms": 0.321445,
+      "mib_per_s": 194.435,
+      "samples_ms": [
+        0.347589,
+        0.411596,
+        0.30722,
+        0.300108,
+        0.321445
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 128,
+      "bytes": 65536,
+      "operation": "decrypt",
+      "median_ms": 0.283781,
+      "mib_per_s": 220.24,
+      "samples_ms": [
+        0.283781,
+        0.293698,
+        0.281577,
+        0.276969,
+        0.291093
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 128,
+      "bytes": 1048576,
+      "operation": "encrypt",
+      "median_ms": 2.241096,
+      "mib_per_s": 446.21,
+      "samples_ms": [
+        3.744341,
+        2.965021,
+        2.241096,
+        2.196921,
+        2.213348
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 128,
+      "bytes": 1048576,
+      "operation": "decrypt",
+      "median_ms": 2.44464,
+      "mib_per_s": 409.058,
+      "samples_ms": [
+        2.787321,
+        2.641574,
+        2.012208,
+        1.940086,
+        2.44464
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 128,
+      "bytes": 1048576,
+      "operation": "encrypt",
+      "median_ms": 5.730806,
+      "mib_per_s": 174.496,
+      "samples_ms": [
+        6.581446,
+        5.385119,
+        5.730806,
+        5.493304,
+        7.827857
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 128,
+      "bytes": 1048576,
+      "operation": "decrypt",
+      "median_ms": 4.431906,
+      "mib_per_s": 225.637,
+      "samples_ms": [
+        4.176773,
+        4.208728,
+        4.431906,
+        5.097433,
+        4.663899
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 192,
+      "bytes": 1024,
+      "operation": "encrypt",
+      "median_ms": 0.018631,
+      "mib_per_s": 52.416,
+      "samples_ms": [
+        0.099569,
+        0.03005,
+        0.018631,
+        0.01743,
+        0.016829
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 192,
+      "bytes": 1024,
+      "operation": "decrypt",
+      "median_ms": 0.017329,
+      "mib_per_s": 56.354,
+      "samples_ms": [
+        0.03546,
+        0.020134,
+        0.017329,
+        0.016828,
+        0.016728
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 192,
+      "bytes": 1024,
+      "operation": "encrypt",
+      "median_ms": 0.032254,
+      "mib_per_s": 30.277,
+      "samples_ms": [
+        0.089753,
+        0.034759,
+        0.032054,
+        0.032254,
+        0.031554
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 192,
+      "bytes": 1024,
+      "operation": "decrypt",
+      "median_ms": 0.030451,
+      "mib_per_s": 32.07,
+      "samples_ms": [
+        0.040268,
+        0.031754,
+        0.030451,
+        0.030051,
+        0.02965
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 192,
+      "bytes": 65536,
+      "operation": "encrypt",
+      "median_ms": 0.188018,
+      "mib_per_s": 332.415,
+      "samples_ms": [
+        0.237002,
+        0.188018,
+        0.139336,
+        0.116998,
+        0.287186
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 192,
+      "bytes": 65536,
+      "operation": "decrypt",
+      "median_ms": 0.132725,
+      "mib_per_s": 470.898,
+      "samples_ms": [
+        0.133626,
+        0.132725,
+        0.130321,
+        0.129219,
+        0.143143
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 192,
+      "bytes": 65536,
+      "operation": "encrypt",
+      "median_ms": 0.324349,
+      "mib_per_s": 192.694,
+      "samples_ms": [
+        0.370126,
+        0.323447,
+        0.324349,
+        0.307421,
+        0.325552
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 192,
+      "bytes": 65536,
+      "operation": "decrypt",
+      "median_ms": 0.276869,
+      "mib_per_s": 225.739,
+      "samples_ms": [
+        0.350193,
+        0.276869,
+        0.280576,
+        0.275566,
+        0.276869
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 192,
+      "bytes": 1048576,
+      "operation": "encrypt",
+      "median_ms": 2.690857,
+      "mib_per_s": 371.629,
+      "samples_ms": [
+        3.299988,
+        2.690857,
+        2.180192,
+        2.696266,
+        2.123797
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 192,
+      "bytes": 1048576,
+      "operation": "decrypt",
+      "median_ms": 1.966831,
+      "mib_per_s": 508.432,
+      "samples_ms": [
+        2.508348,
+        1.919551,
+        2.148338,
+        1.966831,
+        1.965528
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 192,
+      "bytes": 1048576,
+      "operation": "encrypt",
+      "median_ms": 6.711767,
+      "mib_per_s": 148.992,
+      "samples_ms": [
+        7.791595,
+        5.609701,
+        5.888974,
+        6.711767,
+        12.569988
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 192,
+      "bytes": 1048576,
+      "operation": "decrypt",
+      "median_ms": 4.427899,
+      "mib_per_s": 225.841,
+      "samples_ms": [
+        4.264622,
+        4.427899,
+        4.395543,
+        8.7982,
+        5.577646
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 256,
+      "bytes": 1024,
+      "operation": "encrypt",
+      "median_ms": 0.019633,
+      "mib_per_s": 49.741,
+      "samples_ms": [
+        0.17139,
+        0.032255,
+        0.019633,
+        0.01773,
+        0.017128
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 256,
+      "bytes": 1024,
+      "operation": "decrypt",
+      "median_ms": 0.017831,
+      "mib_per_s": 54.768,
+      "samples_ms": [
+        0.047681,
+        0.020935,
+        0.017831,
+        0.017028,
+        0.016929
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 256,
+      "bytes": 1024,
+      "operation": "encrypt",
+      "median_ms": 0.038265,
+      "mib_per_s": 25.521,
+      "samples_ms": [
+        0.132725,
+        0.038265,
+        0.03556,
+        0.063808,
+        0.031653
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 256,
+      "bytes": 1024,
+      "operation": "decrypt",
+      "median_ms": 0.031754,
+      "mib_per_s": 30.754,
+      "samples_ms": [
+        0.046579,
+        0.034158,
+        0.031153,
+        0.031754,
+        0.02975
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 256,
+      "bytes": 65536,
+      "operation": "encrypt",
+      "median_ms": 0.193127,
+      "mib_per_s": 323.621,
+      "samples_ms": [
+        0.255633,
+        0.193127,
+        0.19453,
+        0.169299,
+        0.156177
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 256,
+      "bytes": 65536,
+      "operation": "decrypt",
+      "median_ms": 0.23181,
+      "mib_per_s": 269.617,
+      "samples_ms": [
+        0.13563,
+        0.222476,
+        0.362831,
+        0.263265,
+        0.23181
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 256,
+      "bytes": 65536,
+      "operation": "encrypt",
+      "median_ms": 0.336395,
+      "mib_per_s": 185.793,
+      "samples_ms": [
+        0.430561,
+        0.328782,
+        0.336796,
+        0.317662,
+        0.336395
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 256,
+      "bytes": 65536,
+      "operation": "decrypt",
+      "median_ms": 0.281899,
+      "mib_per_s": 221.711,
+      "samples_ms": [
+        0.294922,
+        0.281398,
+        0.281899,
+        0.277291,
+        0.430262
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 256,
+      "bytes": 1048576,
+      "operation": "encrypt",
+      "median_ms": 2.704584,
+      "mib_per_s": 369.743,
+      "samples_ms": [
+        3.782191,
+        3.056506,
+        2.34064,
+        2.704584,
+        2.247175
+      ]
+    },
+    {
+      "algorithm": "AES-GCM",
+      "bits": 256,
+      "bytes": 1048576,
+      "operation": "decrypt",
+      "median_ms": 1.88814,
+      "mib_per_s": 529.622,
+      "samples_ms": [
+        2.672427,
+        1.88814,
+        1.954457,
+        1.884032,
+        1.875517
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 256,
+      "bytes": 1048576,
+      "operation": "encrypt",
+      "median_ms": 6.198164,
+      "mib_per_s": 161.338,
+      "samples_ms": [
+        6.469543,
+        6.058617,
+        6.198164,
+        5.676641,
+        6.564311
+      ]
+    },
+    {
+      "algorithm": "AES-CBC",
+      "bits": 256,
+      "bytes": 1048576,
+      "operation": "decrypt",
+      "median_ms": 4.538729,
+      "mib_per_s": 220.326,
+      "samples_ms": [
+        6.113113,
+        4.538729,
+        4.270554,
+        5.230051,
+        4.414509
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 2048,
+      "bytes": 0,
+      "operation": "keygen",
+      "median_ms": 68.615466,
+      "mib_per_s": null,
+      "samples_ms": [
+        68.615466,
+        34.644579,
+        102.822371,
+        37.257601,
+        82.663815
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 2048,
+      "bytes": 36,
+      "operation": "encrypt",
+      "median_ms": 0.110796,
+      "mib_per_s": null,
+      "samples_ms": [
+        0.42435,
+        0.081644,
+        0.127726,
+        0.110796,
+        0.086052
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 2048,
+      "bytes": 36,
+      "operation": "decrypt",
+      "median_ms": 1.242197,
+      "mib_per_s": null,
+      "samples_ms": [
+        1.242197,
+        1.185998,
+        1.297094,
+        1.197418,
+        1.359505
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 2048,
+      "bytes": 36,
+      "operation": "sign",
+      "median_ms": 0.926038,
+      "mib_per_s": null,
+      "samples_ms": [
+        1.010387,
+        0.85962,
+        0.896085,
+        1.06839,
+        0.926038
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 2048,
+      "bytes": 36,
+      "operation": "verify",
+      "median_ms": 0.05059,
+      "mib_per_s": null,
+      "samples_ms": [
+        0.05059,
+        0.042676,
+        0.046783,
+        0.059105,
+        0.060207
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 3072,
+      "bytes": 0,
+      "operation": "keygen",
+      "median_ms": 239.633662,
+      "mib_per_s": null,
+      "samples_ms": [
+        239.633662,
+        324.207905,
+        115.578036,
+        256.819253,
+        99.018056
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 3072,
+      "bytes": 36,
+      "operation": "encrypt",
+      "median_ms": 0.208482,
+      "mib_per_s": null,
+      "samples_ms": [
+        0.157278,
+        0.208482,
+        0.240641,
+        0.228119,
+        0.15258
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 3072,
+      "bytes": 36,
+      "operation": "decrypt",
+      "median_ms": 3.790504,
+      "mib_per_s": null,
+      "samples_ms": [
+        3.790504,
+        3.349445,
+        6.487202,
+        3.470867,
+        5.024418
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 3072,
+      "bytes": 36,
+      "operation": "sign",
+      "median_ms": 2.764372,
+      "mib_per_s": null,
+      "samples_ms": [
+        2.871479,
+        2.690336,
+        2.999803,
+        2.764372,
+        2.703961
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 3072,
+      "bytes": 36,
+      "operation": "verify",
+      "median_ms": 0.082452,
+      "mib_per_s": null,
+      "samples_ms": [
+        0.091863,
+        0.074737,
+        0.11972,
+        0.082452,
+        0.077643
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 4096,
+      "bytes": 0,
+      "operation": "keygen",
+      "median_ms": 1285.915927,
+      "mib_per_s": null,
+      "samples_ms": [
+        1285.915927,
+        1773.720791,
+        1388.485854,
+        502.88414,
+        115.37058
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 4096,
+      "bytes": 36,
+      "operation": "encrypt",
+      "median_ms": 0.208013,
+      "mib_per_s": null,
+      "samples_ms": [
+        0.204688,
+        0.208013,
+        0.208823,
+        0.20863,
+        0.175862
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 4096,
+      "bytes": 36,
+      "operation": "decrypt",
+      "median_ms": 7.531403,
+      "mib_per_s": null,
+      "samples_ms": [
+        7.306723,
+        7.374048,
+        8.023444,
+        7.531403,
+        7.551945
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 4096,
+      "bytes": 36,
+      "operation": "sign",
+      "median_ms": 6.396367,
+      "mib_per_s": null,
+      "samples_ms": [
+        6.133203,
+        6.884976,
+        6.663692,
+        6.23804,
+        6.396367
+      ]
+    },
+    {
+      "algorithm": "RSA",
+      "bits": 4096,
+      "bytes": 36,
+      "operation": "verify",
+      "median_ms": 0.135068,
+      "mib_per_s": null,
+      "samples_ms": [
+        0.136358,
+        0.135068,
+        0.160324,
+        0.134276,
+        0.130769
+      ]
+    }
+  ]
+}
